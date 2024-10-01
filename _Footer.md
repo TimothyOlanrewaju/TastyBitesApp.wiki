@@ -1,0 +1,1 @@
+&copy; All rights reserved. Documentation by **Timothy Olanrewaju**
